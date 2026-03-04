@@ -1,0 +1,28 @@
+{
+    "name": "sesd-w2",
+    "version": "1.0.0",
+    "description": "SESD Workshop 2 - TypeScript CLI",
+    "main": "dist/index.js",
+    "scripts": {
+        "build": "tsc",
+        "dev": "ts-node index.ts",
+        "start": "node dist/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "axios": "^1.7.2",
+        "commander": "^12.1.0",
+        "dotenv": "^16.4.5"
+    },
+    "devDependencies": {
+        "@types/node": "^20.14.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.4.5"
+    },
+    "bin": {
+        "sesd-w2": "./dist/index.js"
+    }
+}
